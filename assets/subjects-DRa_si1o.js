@@ -1,0 +1,1 @@
+const e=Object.freeze({math:"mathematics",french:"french",dutch:"dutch",english:"english",spanish:"spanish",science:"sciences",history:"histoire",geography:"histoire",economy:"finance",citizenship:"reasoning",digital:"informatique"});export{e as S};

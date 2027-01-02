@@ -1,0 +1,1 @@
+const n=new WeakMap;function s(t){return{onPointerDown:r=>{n.set(r.currentTarget,r.timeStamp),t(r)},onClick:r=>{if(r.detail!==0)return;const e=n.get(r.currentTarget);e!==void 0&&r.timeStamp-e<700||t(r)}}}export{s as p};

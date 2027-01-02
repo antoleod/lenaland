@@ -1,0 +1,1 @@
+import{m as e}from"./index-DZD9HTpo.js";function i({lines:o}){const t=[o].flat().filter(Boolean);return t.length?e.jsx("div",{className:"question-context","data-testid":"question-context",children:t.map(n=>e.jsx("p",{children:n},n))}):null}export{i as Q};

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="1280" height="720"><style>
+.a{animation:a 3.2s ease-in-out infinite}.a2{animation:a 3.2s ease-in-out -1.6s infinite}@keyframes a{50%{transform:translateY(-4px)}}
+.w{animation:w 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}@keyframes w{0%,to{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.t{animation:t 2.4s ease-in-out infinite}.t2{animation:t 2.4s ease-in-out -1.2s infinite}@keyframes t{50%{opacity:.25}}
+.f{animation:f linear infinite}@keyframes f{from{transform:translateY(-190px)}to{transform:translateY(10px)}}
+.g{animation:g linear infinite}@keyframes g{from{transform:translate(0,-60px) rotate(0)}to{transform:translate(-70px,200px) rotate(300deg)}}
+.d{animation:d 14s ease-in-out infinite alternate}@keyframes d{to{transform:translateX(18px)}}
+.z{animation:z 3.4s ease-in-out infinite}@keyframes z{0%{opacity:0;transform:translate(-4px,8px)}40%{opacity:1}to{opacity:0;transform:translate(6px,-12px)}}
+.l{animation:l 5s linear infinite}@keyframes l{0%,88%,94%,to{opacity:0}90%,92%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#8E2A5E"/><stop offset="1" stop-color="#E0618F"/></linearGradient></defs><rect width="320" height="180" fill="url(#s)"/><g fill="none" stroke="#2A1650" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M160-30L60 180h200z" fill="#FFF1C0" stroke="none" opacity="0.28"/><path d="M0 146h320v40H0z" fill="#8A5230" stroke="none" opacity="1"/><path d="M0 146h320" fill="none" stroke-width="2.4"/><path d="M0 156h320M0 168h320" fill="none" stroke="#6B3E26" stroke-width="1.4"/><path d="M-4-4h54q-4 84-36 128l-20 8zM324-4h-54q4 84 36 128l20 8z" fill="#E0337A"/><path d="M12 0q0 60-12 100M30 0q-2 60-20 104M308 0q0 60 12 100M290 0q2 60 20 104" fill="none" stroke="#A81E58" stroke-width="2.4"/><path d="M-4-4h328v14q-20 14-41 0-20 14-41 0-20 14-41 0-20 14-41 0-20 14-41 0-20 14-41 0-20 14-41 0-20 14-41 0z" fill="#FF5D8F"/></g></svg>

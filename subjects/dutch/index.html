@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>LénaLand : jeux et exercices pour l’école primaire</title>
+    <meta name="description" content="Leçons, quiz et mini-jeux gratuits pour les enfants du primaire, de la P1 à la P6. En français, néerlandais, anglais et espagnol." />
+    <meta name="theme-color" content="#ff8fc6" />
+    <meta name="application-name" content="LénaLand" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="LénaLand" />
+    <meta name="apple-touch-fullscreen" content="yes" />
+
+    <link rel="icon" href="/lenaland/favicon.ico" sizes="any" />
+    <link rel="icon" href="/lenaland/lenaland_app_icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/lenaland/assets/iconos/icon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/lenaland/assets/iconos/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/lenaland/assets/iconos/icon-180.png" />
+    <script>
+      // Same steps as src/app/routing/entryUrl.js.
+      (function normalizeEntry(base, l) {
+        var target = null;
+        if (l.search.indexOf('?/') === 0) {
+          var parts = l.search.slice(2).split('&');
+          var params = parts.slice(1).join('&').replace(/~and~/g, '&');
+          target = base + parts[0].replace(/~and~/g, '&') + (params ? '?' + params : '') + l.hash;
+        } else if (l.pathname !== base && l.pathname.length > 1 && l.pathname.slice(-1) === '/') {
+          target = l.pathname.replace(/\/+$/, '') + l.search + l.hash;
+        }
+        if (target) window.history.replaceState(null, '', target);
+      })('/lenaland/', window.location);
+    </script>
+    <!-- seo:start -->
+    <link rel="canonical" href="https://oryxen.cloud/lenaland/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oryxen Labs" />
+    <meta property="og:locale" content="fr_BE" />
+    <meta property="og:url" content="https://oryxen.cloud/lenaland/" />
+    <meta property="og:title" content="LénaLand : jeux et exercices pour l’école primaire" />
+    <meta property="og:description" content="Leçons, quiz et mini-jeux gratuits pour les enfants du primaire, de la P1 à la P6. En français, néerlandais, anglais et espagnol." />
+    <meta property="og:image" content="https://oryxen.cloud/assets/og/lenaland.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- seo:end -->
+    <script type="module" crossorigin src="/lenaland/assets/index-DZD9HTpo.js"></script>
+    <link rel="stylesheet" crossorigin href="/lenaland/assets/index-CJLec8kq.css">
+  <link rel="manifest" href="/lenaland/manifest.webmanifest"></head>
+  <body>
+    <div id="root"><div style="box-sizing:border-box;width:100%;min-height:100vh;padding:18vh 24px 24px;background:#fff5fa;color:#3b1d4a;font:400 17px/1.55 system-ui,sans-serif"><div style="max-width:34rem;margin:0 auto"><h1 style="font-size:28px;line-height:1.2;margin:0 0 16px">Apprendre en jouant, de la P1 à la P6</h1><p style="margin:0 0 12px">LénaLand propose des leçons, des quiz et des mini-jeux pour les enfants du primaire : calcul, lecture, conjugaison et langues.</p><p style="margin:0 0 12px">L’enfant choisit sa langue au départ : français, néerlandais, anglais ou espagnol. Les exercices suivent son année scolaire.</p><p style="margin:0"><a href="https://oryxen.cloud/" style="color:inherit">Oryxen Labs</a></p></div></div></div>
+  </body>
+</html>
